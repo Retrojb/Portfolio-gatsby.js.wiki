@@ -8,10 +8,10 @@ Anytime you update `gatsby-config.js` make sure to run `npm i` then `gatsby deve
 clearing the local cache `gatsby clean`
 
 graphql: 
-In the `gatsby-config.js` add `gatsby-transformer-json (also available for yaml)
+In the `gatsby-config.js` add `gatsby-transformer-json` (also available for yaml)
    
 *dont have it ? 
-   `npm i -s `gatsby-transformer-json`
+   `npm i -s gatsby-transformer-json`
 
 What the gatsby-config.js 
 ``` 
